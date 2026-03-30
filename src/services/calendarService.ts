@@ -20,7 +20,7 @@ function parseCSV(csv: string): EconomicEvent[] {
     const values = line.split(',');
     const event: Record<string, string | null> = {};
     headers.forEach((header, index) => {
-      let value = values[index];
+      let value: any = values[index];
       if (value === undefined || value === '') {
         value = null;
       }

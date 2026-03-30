@@ -16,7 +16,6 @@ export default function CalendarPage() {
       setLoading(true);
       try {
         const firstDay = new Date(currentDate.getFullYear(), currentDate.getMonth(), 1);
-        const lastDay = new Date(currentDate.getFullYear(), currentDate.getMonth() + 1, 0);
         
         // Extend range to cover the 42 slots in the calendar grid (prev/next month days)
         const gridStart = new Date(firstDay);
